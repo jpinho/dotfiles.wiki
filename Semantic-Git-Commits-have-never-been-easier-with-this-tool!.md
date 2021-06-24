@@ -1,7 +1,7 @@
 A great tool for you never have to think about semantic git commits ever again:
 https://www.npmjs.com/package/semantic-git-commit-cli
 
-You can define a  `.sgcrc`  on a per repo basis. I created a minimalistic config that matches the [general recommendations for Semantic Git Commits](https://www.conventionalcommits.org/en/v1.0.0/#summary) here:
+You can define a  `.sgcrc`  on a per repo basis. I've created a minimalistic config that matches the [general recommendations for Semantic Git Commits](https://www.conventionalcommits.org/en/v1.0.0/#summary) here:
 
 ```
 {
