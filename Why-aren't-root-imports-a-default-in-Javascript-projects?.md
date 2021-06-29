@@ -45,6 +45,6 @@ Additionally, to Typescript you also need to tell Jest (`ts-jest`) how to proper
 }
 ```
 
-The configuration above, basically tells your Jest to resolve all paths under `@/` under `<rootDir>/src`.
+The configuration above, basically tells your Jest to resolve all `@/` paths under `<rootDir>/src`.
 
 That's all folks. If the above didn't quite work for your project setup, let me know [via Stackoverflow](https://stackoverflow.com/questions/ask).
