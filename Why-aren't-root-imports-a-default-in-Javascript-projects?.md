@@ -29,7 +29,7 @@ To configure root imports on your typescript project you need to do exactly 2 th
 
 Given paths are resolved relative to the `baseUrl`, when `paths` are specified, `baseUrl` also needs to be specified ([ref here](https://www.typescriptlang.org/docs/handbook/module-resolution.html#path-mapping)).
 
-Additionally, to Typescript. You also need to tell Jest (`ts-jest`) how to properly resolve your modules.
+Additionally, to Typescript you also need to tell Jest (`ts-jest`) how to properly resolve your modules.
 
 
 ***
