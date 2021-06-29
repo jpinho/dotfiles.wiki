@@ -1,6 +1,6 @@
 ## Who is the guide for?
 
-If you are developing a Typescript NodeJS project and you want to configure root imports, both on your code and for our Jest tests, then this post is for you.
+If you are developing a Typescript NodeJS project and you want to configure root imports, both on your code and for your Jest tests, then this post is for you.
 
 ## What are root imports?
 
